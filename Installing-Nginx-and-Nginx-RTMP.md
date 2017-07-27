@@ -17,8 +17,8 @@ Install the Unzip package.
 `yum install unzip`
 
 Extract the Nginx and Nginx-RTMP source.
-```tar -zxvf nginx-1.13.3.tar.gz
-   unzip master.zip```
+`tar -zxvf nginx-1.13.3.tar.gz
+   unzip master.zip`
 
 Switch to the Nginx directory.
 `cd nginx-1.13.3`
