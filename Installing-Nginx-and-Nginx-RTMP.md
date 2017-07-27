@@ -63,9 +63,8 @@ Compile and install Nginx with Nginx-RTMP.
 
 Install the Nginx init scripts.
 
-`  sudo wget https://raw.github.com/JasonGiedymin/nginx-init-ubuntu/master/nginx -O /etc/init.d/nginx`
 
-`   sudo chmod +x /etc/init.d/nginx`
+`   $ sudo /usr/local/nginx/sbin/nginx`
 
 `   sudo chkconfig nginx on`
 
