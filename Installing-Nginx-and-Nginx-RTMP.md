@@ -6,8 +6,9 @@ Install the tools required to compile Nginx and Nginx-RTMP from source.
 `yum groupinstall "Development Tools"`
 
 Make a working directory and switch to it.
-`mkdir ~/working`
-`cd ~/working`
+
+`mkdir ~/working
+cd ~/working`
 
 Download the Nginx and Nginx-RTMP source.
 `wget https://nginx.org/download/nginx-1.13.3.tar.gz`
@@ -80,6 +81,7 @@ Configuring Nginx-RTMP and FFmpeg
 Open the Nginx configuration file.
 
 `sudo nano /usr/local/nginx/conf/nginx.conf`
+
 Append the following.
 
 `rtmp {
