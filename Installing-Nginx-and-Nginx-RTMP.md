@@ -8,9 +8,9 @@ Install the tools required to compile Nginx and Nginx-RTMP from source.
 
 Make a working directory and switch to it.
 
-`mkdir ~/working
+`mkdir ~/working`
 
-cd ~/working`
+`cd ~/working`
 
 Download the Nginx and Nginx-RTMP source.
 
@@ -24,17 +24,17 @@ Install the Unzip package.
 
 Extract the Nginx and Nginx-RTMP source.
 
-`tar -zxvf nginx-1.13.3.tar.gz
+ `  tar -zxvf nginx-1.13.3.tar.gz`
 
-   unzip master.zip`
+ `  unzip master.zip`
 
 Switch to the Nginx directory.
 
-`cd nginx-1.13.3`
+`   cd nginx-1.13.3`
 
 Add modules that Nginx will be compiled with. Nginx-RTMP is included.
 
-`./configure --with-http_ssl_module --add-module=../nginx-rtmp-module-master`
+`   ./configure --with-http_ssl_module --add-module=../nginx-rtmp-module-master`
 
 You may get some errors like the following
 
@@ -44,7 +44,7 @@ option, or install the PCRE library into the system, or build the PCRE library
 statically from the source with nginx by using --with-pcre= option.
 To fix it, enter
 
-`# yum install pcre-devel.x86_64`
+`   # yum install pcre-devel.x86_64`
 
 /configure: error: SSL modules require the OpenSSL library.
 You can either do not enable the modules, or install the OpenSSL library
@@ -52,37 +52,37 @@ into the system, or build the OpenSSL library statically from the source
 with nginx by using --with-openssl= option.
 To fix it, enter
 
-`# yum install openssl.x86_64 openssl-devel.x86_64`
+`   # yum install openssl.x86_64 openssl-devel.x86_64`
 
 
 Compile and install Nginx with Nginx-RTMP.
 
-`make`
+`  make`
 
-`sudo make install`
+`  sudo make install`
 
 Install the Nginx init scripts.
 
-`  sudo wget https://raw.github.com/JasonGiedymin/nginx-init-ubuntu/master/nginx -O /etc/init.d/nginx
+`  sudo wget https://raw.github.com/JasonGiedymin/nginx-init-ubuntu/master/nginx -O /etc/init.d/nginx`
 
-   sudo chmod +x /etc/init.d/nginx
+`   sudo chmod +x /etc/init.d/nginx`
 
-   sudo chkconfig nginx on`
+`   sudo chkconfig nginx on`
 
 Start and stop Nginx to generate configuration files.
 
-`sudo service nginx start
+`sudo service nginx start`
 
- sudo service nginx stop`
+` sudo service nginx stop`
 
 
 Installing FFmpeg
 
 Add the FFmpeg PPA.
 
-`sudo yum install software-properties-common
+`sudo yum install software-properties-common`
 
- sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next`
+` sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next`
 
 Update the package lists.
 
