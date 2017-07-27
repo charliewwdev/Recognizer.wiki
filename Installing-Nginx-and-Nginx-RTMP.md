@@ -11,15 +11,14 @@ Make a working directory and switch to it.
 
 Download the Nginx and Nginx-RTMP source.
 `wget https://nginx.org/download/nginx-1.13.3.tar.gz`
-
 `wget https://github.com/arut/nginx-rtmp-module/archive/master.zip`
 
 Install the Unzip package.
 `yum install unzip`
 
 Extract the Nginx and Nginx-RTMP source.
-`tar -zxvf nginx-1.13.3.tar.gz`
-`unzip master.zip`
+```tar -zxvf nginx-1.13.3.tar.gz
+   unzip master.zip```
 
 Switch to the Nginx directory.
 `cd nginx-1.13.3`
@@ -50,20 +49,20 @@ Compile and install Nginx with Nginx-RTMP.
 `sudo make install`
 
 Install the Nginx init scripts.
-`sudo wget https://raw.github.com/JasonGiedymin/nginx-init-ubuntu/master/nginx -O /etc/init.d/nginx`
-`sudo chmod +x /etc/init.d/nginx`
-`sudo update-rc.d nginx defaults`
+```sudo wget https://raw.github.com/JasonGiedymin/nginx-init-ubuntu/master/nginx -O /etc/init.d/nginx
+   sudo chmod +x /etc/init.d/nginx
+   sudo update-rc.d nginx defaults```
 
 Start and stop Nginx to generate configuration files.
 
-`sudo service nginx start`
-`sudo service nginx stop`
-`Installing FFmpeg`
+```sudo service nginx start
+`sudo service nginx stop```
+Installing FFmpeg
 
 Add the FFmpeg PPA.
 
-`sudo yum install software-properties-common`
-`sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next`
+```sudo yum install software-properties-common
+sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next```
 
 Update the package lists.
 
