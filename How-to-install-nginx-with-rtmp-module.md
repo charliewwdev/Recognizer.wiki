@@ -1,11 +1,14 @@
 
 `yum install  install build-essential libpcre3 libpcre3-dev libssl-dev`
+
 `yum groupinstall "Development Tools"`
 
 `mkdir ~/working`
+
 `cd ~/working`
 
 `wget https://nginx.org/download/nginx-1.13.3.tar.gz`
+
 `wget https://github.com/arut/nginx-rtmp-module/archive/master.zip`
 
 `yum install unzip`
