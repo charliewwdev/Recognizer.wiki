@@ -87,7 +87,7 @@ Update the package lists.
 
 `sudo yum update`
 
-Install FFmpeg.
+Install FFmpeg. or refer to https://www.vultr.com/docs/how-to-install-ffmpeg-on-centos
 
 `sudo yum install ffmpeg`
 
